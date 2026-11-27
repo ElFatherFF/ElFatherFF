@@ -1,1 +1,9 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="110" fill="#080808"/>
+<circle cx="256" cy="256" r="190" fill="#240000" stroke="#ff2929" stroke-width="12"/>
+<path d="M256 95 L390 175 L390 335 L256 415 L122 335 L122 175 Z" fill="#111" stroke="#ff2929" stroke-width="10"/>
+<text x="256" y="275" text-anchor="middle" font-size="115" font-weight="bold" fill="#ff2929" font-family="Arial">FF</text>
+<text x="256" y="335" text-anchor="middle" font-size="32" font-weight="bold" fill="white" font-family="Arial">FATHER</text>
+</svg>
+
