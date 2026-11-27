@@ -1,1 +1,12 @@
 
+{
+  "name": "El Father FF",
+  "short_name": "Father FF",
+  "description": "Herramientas gaming y mantenimiento",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#b90000",
+  "orientation": "portrait"
+}
+
